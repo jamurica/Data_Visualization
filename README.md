@@ -1,0 +1,3 @@
+- Visualization of NBA 2k20 data: team, player stats
+- Data exported via Kaggle: https://www.kaggle.com/datasets/isaienkov/nba2k20-player-dataset
+- Techniques used: Matplotlib, Seaborn, Bokeh, Streamlit
