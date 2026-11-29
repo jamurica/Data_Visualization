@@ -1,16 +1,28 @@
-﻿.venv/
-.review/
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
 __pycache__/
 *.py[cod]
+
+# Jupyter Notebook
 .ipynb_checkpoints/
+
+# Local AI agent review files
+.review/
+
+# Environment variables and secrets
 .env
-.env.*
-!.env.example
 .streamlit/secrets.toml
+
+# IDE settings
 .vscode/
 .idea/
-*.swp
+
+# Temporary and system files
 *.tmp
-*.log
 .DS_Store
 Thumbs.db

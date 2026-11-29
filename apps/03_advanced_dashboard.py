@@ -205,6 +205,11 @@ with tab3:
     top_n = st.slider("Number of players", 5, 30, 10)
 
     top_players = df_filtered.sort_values(sort_col, ascending=False).head(top_n)
+    ranking_columns = list(
+        dict.fromkeys(["full_name", "team", "rating", "salary_mln", sort_col])
+    )
     st.dataframe(
-        top_players[["full_name", "team", "rating", "salary_mln"]], width="stretch"
+        top_players[ranking_columns],
+        width="stretch",
+        column_config={column: field_label(column) for column in ranking_columns},
     )

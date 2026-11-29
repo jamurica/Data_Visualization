@@ -29,9 +29,10 @@ def modify_doc(doc):
         title="NOC code", completions=noc_codes, value="USA", width=200
     )
 
+    first_year = df_medals["Year"].min()
     year_slider = RangeSlider(
         title="Year range (updates on release)",
-        start=df_medals["Year"].min(),
+        start=first_year,
         end=df_medals["Year"].max(),
         value=(1920, 2016),
         step=2,
@@ -100,7 +101,8 @@ def modify_doc(doc):
         height=450,
     )
 
-    p.x_range.bounds = (1900, None)
+    bar_width = 1.5
+    p.x_range.bounds = (first_year - bar_width / 2, None)
     p.y_range.bounds = (0, None)
 
     medal_types = ["Bronze", "Silver", "Gold"]
@@ -109,7 +111,7 @@ def modify_doc(doc):
     p.vbar_stack(
         medal_types,
         x="Year",
-        width=1.5,
+        width=bar_width,
         color=colors,
         source=source,
         legend_label=["Bronze", "Silver", "Gold"],
