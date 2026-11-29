@@ -1,0 +1,16 @@
+﻿.venv/
+.review/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.vscode/
+.idea/
+*.swp
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
